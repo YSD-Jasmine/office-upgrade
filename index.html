@@ -14,6 +14,8 @@
             --orange: #e67e22;
             --green: #27ae60;
             --red: #e74c3c;
+            --gold: #d4af37;
+            --dark: #1a252f;
             --border: #e0e4e8;
             --shadow: 0 2px 12px rgba(0,0,0,0.06);
         }
@@ -28,13 +30,9 @@
             padding: 0 0 50px;
         }
 
-        .container {
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 0 12px;
-        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 12px; }
 
-        /* ---------- 首年特价横幅 ---------- */
+        /* 优惠横幅 */
         .promo-banner {
             background: linear-gradient(135deg, #ff6b35, #f7931e);
             color: white;
@@ -43,283 +41,152 @@
             margin-bottom: 25px;
             box-shadow: 0 4px 16px rgba(255,107,53,0.25);
         }
-        .promo-banner h2 {
-            font-size: 1.8em;
-            margin-bottom: 6px;
-            letter-spacing: 1px;
-        }
-        .promo-banner .sub {
-            font-size: 1em;
-            opacity: 0.9;
-            margin-bottom: 18px;
-        }
-        .promo-cards {
-            display: flex;
-            justify-content: center;
-            gap: 18px;
-            flex-wrap: wrap;
-        }
+        .promo-banner h2 { font-size: 1.8em; margin-bottom: 6px; letter-spacing: 1px; }
+        .promo-banner .sub { font-size: 1em; opacity: 0.9; margin-bottom: 18px; }
+        .promo-cards { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
         .promo-card {
             background: rgba(255,255,255,0.15);
             backdrop-filter: blur(8px);
             border-radius: 12px;
             padding: 15px 22px;
-            min-width: 140px;
+            min-width: 150px;
             text-align: center;
             border: 1px solid rgba(255,255,255,0.3);
         }
-        .promo-card .level {
-            font-size: 1em;
-            font-weight: bold;
-            margin-bottom: 4px;
-        }
-        .promo-card .new-price {
-            font-size: 2.2em;
-            font-weight: bold;
-        }
-        .promo-card .old-price {
-            font-size: 0.9em;
-            text-decoration: line-through;
-            opacity: 0.75;
-            margin: 4px 0 6px;
-        }
-        .promo-card .badge {
-            display: inline-block;
-            background: white;
-            color: #ff6b35;
-            font-size: 0.8em;
-            font-weight: bold;
-            padding: 2px 12px;
-            border-radius: 20px;
-        }
+        .promo-card .level { font-size: 1em; font-weight: bold; margin-bottom: 4px; }
+        .promo-card .new-price { font-size: 2.2em; font-weight: bold; }
+        .promo-card .old-price { font-size: 0.9em; text-decoration: line-through; opacity: 0.75; margin: 4px 0 6px; }
+        .promo-card .badge { display: inline-block; background: white; color: #ff6b35; font-size: 0.8em; font-weight: bold; padding: 2px 12px; border-radius: 20px; }
 
-        /* ---------- 下载区域 ---------- */
-        .download-bar {
-            background: var(--card-bg);
-            border-radius: 14px;
-            padding: 20px 25px;
-            margin: 25px 0 15px;
-            box-shadow: var(--shadow);
-            text-align: center;
-        }
-        .download-bar h2 {
-            margin-bottom: 10px;
-            font-size: 1.4em;
-        }
-        .download-link {
-            display: inline-block;
-            background: var(--blue);
+        /* 企业版横幅 */
+        .enterprise-banner {
+            background: linear-gradient(135deg, #1a252f, #2c3e50);
             color: white;
-            padding: 10px 30px;
-            border-radius: 30px;
-            font-size: 1.1em;
-            text-decoration: none;
-            font-weight: bold;
-            margin: 8px 0;
-            transition: background 0.2s;
-        }
-        .download-link:hover { background: #1c6ea4; }
-        .extract-code {
-            display: inline-block;
-            background: #f0f3f7;
-            padding: 6px 20px;
-            border-radius: 20px;
-            font-family: monospace;
-            font-size: 1.2em;
-            font-weight: bold;
-            color: #e67e22;
-            margin-left: 15px;
-        }
-
-        /* ---------- 头部 ---------- */
-        .hero {
-            text-align: center;
-            padding: 10px 10px 5px;
-        }
-        .hero h1 {
-            font-size: 2em;
-            color: #1a1a2e;
-            margin-bottom: 6px;
-        }
-        .hero .subtitle {
-            color: var(--sub);
-            font-size: 1em;
-        }
-
-        /* ---------- 价格卡片（原价） ---------- */
-        .price-row {
+            border-radius: 14px;
+            padding: 25px;
+            margin: 25px 0;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
             display: flex;
-            gap: 16px;
+            align-items: center;
+            justify-content: space-between;
             flex-wrap: wrap;
-            margin: 15px 0 30px;
+            border: 1px solid var(--gold);
         }
-        .price-card {
-            flex: 1 1 220px;
+        .enterprise-banner h2 { color: var(--gold); font-size: 1.6em; margin-bottom: 8px; }
+        .enterprise-banner p { opacity: 0.85; font-size: 1em; }
+        .enterprise-banner .btn-buy {
+            background: var(--gold); color: var(--dark); padding: 12px 30px;
+            border-radius: 30px; font-weight: bold; font-size: 1.1em; text-decoration: none;
+            transition: .2s; box-shadow: 0 4px 15px rgba(212,175,55,0.4);
+        }
+        .enterprise-banner .btn-buy:hover { transform: translateY(-2px); }
+
+        /* 下载区域 */
+        .download-bar { background: var(--card-bg); border-radius: 14px; padding: 20px 25px; margin: 25px 0 15px; box-shadow: var(--shadow); text-align: center; }
+        .download-bar h2 { margin-bottom: 10px; font-size: 1.4em; }
+        .download-link { display: inline-block; background: var(--blue); color: white; padding: 10px 30px; border-radius: 30px; font-size: 1.1em; text-decoration: none; font-weight: bold; margin: 8px 0; transition: background 0.2s; }
+        .download-link:hover { background: #1c6ea4; }
+
+        /* 更新日志卡片 */
+        .changelog {
             background: var(--card-bg);
             border-radius: 14px;
-            padding: 22px 18px;
-            text-align: center;
+            padding: 22px 26px;
+            margin: 0 0 20px;
             box-shadow: var(--shadow);
-            border: 2px solid transparent;
-            transition: .2s;
-        }
-        .price-card:hover { border-color: var(--blue); }
-        .price-card.recommend {
-            border-color: var(--orange);
-            position: relative;
-        }
-        .price-card.recommend::before {
-            content: "推荐";
-            position: absolute;
-            top: -12px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: var(--orange);
-            color: #fff;
-            padding: 3px 16px;
-            border-radius: 20px;
-            font-size: .8em;
-            font-weight: bold;
-        }
-        .price-card h2 {
-            font-size: 1.2em;
-            margin-bottom: 6px;
-        }
-        .price-card .price {
-            font-size: 2em;
-            font-weight: bold;
-            color: var(--orange);
-            margin: 8px 0;
-        }
-        .price-card .price small {
-            font-size: .5em;
-            color: var(--sub);
-            font-weight: normal;
-        }
-
-        /* ---------- 对比表格 ---------- */
-        .section-title {
-            font-size: 1.3em;
-            margin: 28px 0 12px;
-            padding-left: 6px;
             border-left: 4px solid var(--blue);
         }
-        .table-wrap {
-            overflow-x: auto;
-            background: var(--card-bg);
+        .changelog h3 { font-size: 1.15em; margin-bottom: 10px; color: var(--text); }
+        .changelog h3 .ver {
+            display: inline-block;
+            background: var(--orange);
+            color: #fff;
+            font-size: 0.75em;
+            padding: 2px 10px;
             border-radius: 10px;
-            box-shadow: var(--shadow);
-            margin-bottom: 20px;
+            margin-left: 8px;
+            vertical-align: middle;
         }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            min-width: 600px;
-            font-size: .92em;
+        .changelog ul { list-style: none; padding: 0; }
+        .changelog li {
+            padding: 5px 0;
+            line-height: 1.75;
+            font-size: 0.93em;
+            border-bottom: 1px dashed #eef1f5;
         }
-        thead th {
-            background: #f0f3f7;
-            padding: 10px 12px;
-            text-align: center;
-            font-weight: 600;
-            border-bottom: 2px solid var(--border);
-        }
-        tbody td {
-            padding: 9px 12px;
-            border-bottom: 1px solid var(--border);
-            text-align: center;
-        }
-        tbody td:first-child { text-align: left; font-weight: 500; }
+        .changelog li:last-child { border-bottom: none; }
+        .changelog li strong { color: var(--blue); }
+        .changelog li .star { color: var(--orange); font-weight: bold; }
+
+        .hero { text-align: center; padding: 10px 10px 5px; }
+        .hero h1 { font-size: 2.2em; color: #1a1a2e; margin-bottom: 6px; }
+        .hero .subtitle { color: var(--sub); font-size: 1.1em; }
+
+        /* 价格卡片 */
+        .price-row { display: flex; gap: 16px; flex-wrap: wrap; margin: 20px 0 30px; }
+        .price-card { flex: 1 1 220px; background: var(--card-bg); border-radius: 14px; padding: 22px 18px; text-align: center; box-shadow: var(--shadow); border: 2px solid transparent; transition: .2s; }
+        .price-card:hover { border-color: var(--blue); }
+        .price-card.recommend { border-color: var(--orange); position: relative; }
+        .price-card.recommend::before { content: "主力推荐"; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--orange); color: #fff; padding: 3px 16px; border-radius: 20px; font-size: .8em; font-weight: bold; }
+        .price-card h2 { font-size: 1.2em; margin-bottom: 6px; }
+        .price-card .price { font-size: 2em; font-weight: bold; color: var(--orange); margin: 8px 0; }
+        .price-card .price small { font-size: .5em; color: var(--sub); font-weight: normal; }
+        .price-card .desc { font-size: 0.9em; color: #666; }
+
+        /* 对比表格 */
+        .section-title { font-size: 1.3em; margin: 35px 0 12px; padding-left: 10px; border-left: 4px solid var(--blue); font-weight: bold; }
+        .table-wrap { overflow-x: auto; background: var(--card-bg); border-radius: 10px; box-shadow: var(--shadow); margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; min-width: 700px; font-size: .9em; }
+        thead th { background: #f0f3f7; padding: 12px 8px; text-align: center; font-weight: 600; border-bottom: 2px solid var(--border); }
+        thead th:first-child { text-align: left; padding-left: 20px; }
+        tbody td { padding: 10px 8px; border-bottom: 1px solid var(--border); text-align: center; }
+        tbody td:first-child { text-align: left; font-weight: 500; padding-left: 20px; }
+        tbody td.desc { color: #666; font-size: .92em; text-align: left; }
         tbody tr:hover { background: #fafbfc; }
-
-        .check { color: var(--green); font-size: 1.1em; }
+        .check { color: var(--green); font-size: 1.1em; font-weight: bold; }
         .cross { color: #ccc; font-size: 1.1em; }
+        .highlight-col { background: rgba(212,175,55,0.05); border-left: 1px solid #faeecd; border-right: 1px solid #faeecd; }
+        thead th.highlight-col { color: #b8860b; }
 
-        /* ---------- 试用提示 ---------- */
-        .trial-note {
-            background: #fff8e1;
-            border-left: 4px solid var(--orange);
-            padding: 14px 18px;
-            border-radius: 8px;
-            margin: 20px 0;
-            font-size: .95em;
-        }
+        .note { background: #fff8e1; border-left: 4px solid var(--orange); padding: 14px 18px; border-radius: 8px; margin: 20px 0; font-size: .93em; line-height: 1.8; }
 
-        /* ---------- 联系方式 ---------- */
-        .contact-card {
-            background: var(--card-bg);
-            border-radius: 14px;
-            padding: 22px 24px;
-            text-align: center;
-            box-shadow: var(--shadow);
-            margin: 30px 0 15px;
-        }
+        .contact-card { background: var(--card-bg); border-radius: 14px; padding: 22px 24px; text-align: center; box-shadow: var(--shadow); margin: 30px 0 15px; }
         .contact-card h2 { margin-bottom: 10px; }
-        .contact-card a {
-            color: var(--blue);
-            text-decoration: none;
-            font-weight: bold;
-        }
+        .contact-card a { color: var(--blue); text-decoration: none; font-weight: bold; }
         .contact-card a:hover { text-decoration: underline; }
 
-        /* 收款码 */
-        .qr-row {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            flex-wrap: wrap;
-            margin: 20px 0;
-        }
-        .qr-item {
-            text-align: center;
-        }
-        .qr-item img {
-            width: 180px;
-            height: 180px;
-            border-radius: 10px;
-            border: 1px solid #eee;
-        }
-        .qr-item p {
-            margin-top: 8px;
-            font-size: 0.9em;
-            color: #666;
-        }
+        .footer { text-align: center; color: #aaa; font-size: .85em; margin-top: 20px; padding-top: 15px; border-top: 1px solid var(--border); }
 
-        /* ---------- 底部 ---------- */
-        .footer {
-            text-align: center;
-            color: #aaa;
-            font-size: .85em;
-            margin-top: 20px;
-            padding-top: 15px;
-            border-top: 1px solid var(--border);
+        @media (max-width: 768px) {
+            .enterprise-banner { text-align: center; justify-content: center; flex-direction: column; gap: 20px; }
+            .hero h1 { font-size: 1.6em; }
         }
     </style>
 </head>
 <body>
 
-<!-- ===== 首年特价横幅 ===== -->
+<!-- ===== 优惠横幅 ===== -->
 <div class="promo-banner">
-    <h2>🎉 首年特惠 · 限时推广</h2>
-    <div class="sub">即日起注册，享受首年推广价（次年恢复原价）</div>
+    <h2>🎉 低价抢占市场 · 年度授权</h2>
+    <div class="sub">支持升级补差价 · 老客户续费享 8 折（留住老客户）</div>
     <div class="promo-cards">
         <div class="promo-card">
-            <div class="level">普通会员</div>
-            <div class="new-price">¥19</div>
-            <div class="old-price">原价 ¥29</div>
-            <div class="badge">首年特价</div>
-        </div>
-        <div class="promo-card">
-            <div class="level">高级会员</div>
-            <div class="new-price">¥49</div>
-            <div class="old-price">原价 ¥59</div>
-            <div class="badge">首年特价</div>
-        </div>
-        <div class="promo-card">
-            <div class="level">超级会员</div>
+            <div class="level">普通会员 · 续费价</div>
             <div class="new-price">¥79</div>
-            <div class="old-price">原价 ¥89</div>
-            <div class="badge">首年特价</div>
+            <div class="old-price">原价 ¥99</div>
+            <div class="badge">续费 8 折</div>
+        </div>
+        <div class="promo-card">
+            <div class="level">高级会员 · 续费价</div>
+            <div class="new-price">¥239</div>
+            <div class="old-price">原价 ¥299</div>
+            <div class="badge">续费 8 折</div>
+        </div>
+        <div class="promo-card">
+            <div class="level">超级会员 · 续费价</div>
+            <div class="new-price">¥559</div>
+            <div class="old-price">原价 ¥699</div>
+            <div class="badge">续费 8 折</div>
         </div>
     </div>
 </div>
@@ -328,159 +195,221 @@
 
     <!-- ===== 下载区域 ===== -->
     <div class="download-bar">
-        <h2>📥 软件下载</h2>
-        <p>安装包存放于百度网盘，请下载后安装并激活：</p>
-        <a class="download-link" href="https://pan.baidu.com/s/1OlH18a3UxbwHP2p4ys3ZwQ" target="_blank">🔗 百度网盘链接</a>
-        <span class="extract-code">提取码: 6666</span>
-        <p style="margin-top:10px; font-size:0.9em; color:#666;">如链接失效，请联系QQ或微信补发。</p>
+        <h2>📥 软件下载 · <span style="color:var(--orange);">V1.3.0.0</span></h2>
+        <p>安装包托管于 Gitee Releases，下载后双击安装并激活：</p>
+        <a class="download-link" href="https://gitee.com/YSD123_1_0/vsto/releases/download/1.3.0.0/%E6%98%93%E5%BB%BA%E9%80%9A%E6%99%BA%E8%83%BD%E5%8A%9E%E5%85%AC%E5%B9%B3%E5%8F%B0.exe" target="_blank">⬇ 立即下载 易建通智能办公平台.exe</a>
+        <p style="margin-top:10px; font-size:0.9em; color:#666;">
+            所有会员档位共用同一安装包 · 装好后按授权等级自动解锁对应功能<br>
+            如链接失效，请联系 QQ / 微信 969814912 补发
+        </p>
     </div>
 
-    <!-- ===== 头部 ===== -->
+    <!-- ===== 最新版本更新日志 ===== -->
+    <div class="changelog">
+        <h3>🎉 V1.3.0.0 史诗级更新 <span class="ver">最新版</span></h3>
+        <ul>
+            <li><strong>底层加固</strong>：修复历史已知缺陷，全面提升运行稳定性。</li>
+            <li><strong>视觉焕新</strong>：全新上线全局皮肤主题管理，大幅美化文档配置器及核心窗体交互 UI。</li>
+            <li><span class="star">★ 核心突破</span>：重磅推出全自动 <strong>RPA 数字员工</strong>。打通 CAD、Excel、DAT 多源数据，实现自动登记台账、批量生成、坐标导入、清转数值、图表固化、静默打印及台账回写的无人值守闭环。</li>
+            <li><strong>性能跃升</strong>：彻底重构生成引擎底层，批量生成速度指数级提升。</li>
+            <li><strong>智能诊断</strong>：新增任务前置校验与节点耗时监控，跑前预判风险，跑后自动生成体检报告。</li>
+            <li><strong>数据洞察</strong>：全新上线报表汇报模块，让台账数据产生更多业务价值。</li>
+        </ul>
+    </div>
+
     <div class="hero">
         <h1>🚀 易建通 — 智能办公平台</h1>
-        <p class="subtitle">基于 Excel 的 VSTO 插件 · 支持多领域多专业 让内业资料生成进入秒时代</p>
+        <p class="subtitle">基于 Excel 的 VSTO 插件 · 建设工程垂直 RPA 中台 · 让内业资料生成进入秒时代</p>
     </div>
 
-    <!-- ===== 原价卡片（保留） ===== -->
+    <!-- ===== 价格卡片 ===== -->
     <div class="price-row">
         <div class="price-card">
             <h2>普通会员</h2>
-            <div class="price">¥29 <small>/ 年</small></div>
-            <p>核心生成 + 基础工具箱</p>
+            <div class="price">¥99 <small>/ 年</small></div>
+            <p class="desc">批量生成资料 · 无限扩展 · 基础工具箱</p>
         </div>
         <div class="price-card recommend">
             <h2>高级会员</h2>
-            <div class="price">¥59 <small>/ 年</small></div>
-            <p>全套后处理 + 图表 + CAD</p>
+            <div class="price">¥299 <small>/ 年</small></div>
+            <p class="desc">全套后处理 · 数据增强 · 专业图表</p>
         </div>
         <div class="price-card">
             <h2>超级会员</h2>
-            <div class="price">¥89 <small>/ 年</small></div>
-            <p>无限扩展 + 旗舰功能</p>
+            <div class="price">¥699 <small>/ 年</small></div>
+            <p class="desc">CAD 提取 · 矿料掺配 · 视觉大屏 · 5 套皮肤</p>
+        </div>
+        <div class="price-card" style="border-color: var(--gold); background: #fffdf5;">
+            <h2 style="color:#b8860b;">企业托管版</h2>
+            <div class="price" style="color:#b8860b;">¥1999 <small style="color:#b8860b;">/ 年起</small></div>
+            <p class="desc">包含超级全部<br><strong>+ 无人值守 RPA 数字员工</strong></p>
         </div>
     </div>
 
-    <!-- ===== 功能对比表 ===== -->
+    <div class="note">
+        <strong>⬆️ 支持升级补差价</strong>：普通→高级补 ¥200，高级→超级补 ¥400，普通→超级补 ¥600，超级→企业托管补 ¥1300。补差价后有效期重置为 1 年，不重复付费。<br>
+        <strong>🔄 续费优惠</strong>：老客户连续续费享 8 折（第二年及以后）：普通 ¥79 / 高级 ¥239 / 超级 ¥559。<br>
+        <strong>🎁 核心承诺</strong>：批量生成 Excel 与 Word 资料、无限扩展 Ribbon、无代码配置器 —— <strong>所有档位全部开放</strong>，不阉割。
+    </div>
 
-    <div class="section-title">⚙️ 系统设置</div>
+    <!-- ===== 企业版横幅 ===== -->
+    <div class="enterprise-banner">
+        <div>
+            <h2>👑 企业托管旗舰版 (RPA 数字员工)</h2>
+            <p>下班配置好，半夜电脑自己干活。自动生成、自动后处理、自动打印、自动回写。第二天来直接拿资料！</p>
+        </div>
+        <a href="tencent://message/?uin=969814912" class="btn-buy">立即升级企业版</a>
+    </div>
+
+    <!-- ===== 1. 批量生成（全档开放）===== -->
+    <div class="section-title">📄 批量生成（核心承诺 · 全档开放）</div>
     <div class="table-wrap">
         <table>
-            <thead><tr><th>功能</th><th>普通</th><th>高级</th><th>超级</th></tr></thead>
+            <thead><tr><th>功能</th><th>说明</th><th>普通</th><th>高级</th><th>超级</th><th class="highlight-col">企业托管</th></tr></thead>
             <tbody>
-                <tr><td>系统登录 / 退出</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>存储设置（工程资料根目录）</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>会员注册 / 解绑</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>检查更新</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>文档配置器</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>切换模板（嵌入/本地）</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
+                <tr><td>批量生成 Excel</td><td class="desc">委托单 / 报告 / 检验批，整行映射 + 公式引用 + 清公式 + 删首表 + 另存，无限节点 · 无限行</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>批量生成 Word</td><td class="desc">报审单，书签替换 + 多列拼接 + 前缀后缀，无限节点 · 无限行</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>生成流程内置</td><td class="desc">清公式转数值 / 删除首表 / DAT 坐标导入 / 书签替换（生成时自动完成，不勾就废品）</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>无代码配置器</td><td class="desc">树形配置，PropertyGrid 直接改 JSON，业务大类随意扩展</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>无限扩展 Ribbon</td><td class="desc">自定义业务大类，工程 / 餐饮 / 销售 / 医疗全行业通用</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>生成失败清单导出</td><td class="desc">自动写 Excel 报告，列出失败行号 + 原因</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
             </tbody>
         </table>
     </div>
 
-    <div class="section-title">📁 办公区（动态菜单）</div>
+    <!-- ===== 2. 基础工具箱（普通）===== -->
+    <div class="section-title">🧰 基础工具箱（普通可用）</div>
     <div class="table-wrap">
         <table>
-            <thead><tr><th>一级菜单</th><th>说明</th><th>普通</th><th>高级</th><th>超级</th></tr></thead>
+            <thead><tr><th>功能</th><th>说明</th><th>普通</th><th>高级</th><th>超级</th><th class="highlight-col">企业托管</th></tr></thead>
             <tbody>
-                <tr><td>委托单</td><td>系统自带，动态菜单</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>报告</td><td>系统自带，动态菜单</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>检验批</td><td>系统自带，动态菜单</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>新建大类</td><td>自定义动态菜单 工程类、餐饮类、汽车类均可</td><td>最多1个</td><td>最多3个</td><td><strong>无限</strong></td></tr>
+                <tr><td>跨文件单元格批量插图</td><td class="desc">按台账文件名批量插图到指定单元格（章/签名/照片）</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>基础填充 / 提取</td><td class="desc">单列映射，台账 ↔ 外部 Excel 批量读写</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>文件名提取</td><td class="desc">扫文件夹输出 Excel 文件列表（序号/名称/扩展名/路径）</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>批量创建工作表</td><td class="desc">按选中单元格的值批量建 sheet（自动去重/合规命名）</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>提取工作表名称</td><td class="desc">生成对照表，供重命名使用</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>应用工作表重命名</td><td class="desc">按对照表批量改 sheet 名（冲突自动加后缀）</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>工作表导航</td><td class="desc">快速显示/隐藏/切换 sheet（几十张表也能秒定位）</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>快捷方式启动器</td><td class="desc">任务窗格卡片式快捷启动，支持拖拽排序、自定义图标</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
             </tbody>
         </table>
     </div>
 
-    <div class="section-title">🧰 工具箱</div>
+    <!-- ===== 3. 高级后处理工具箱 ===== -->
+    <div class="section-title">⚙️ 高级后处理工具箱（高级会员起）</div>
     <div class="table-wrap">
         <table>
-            <thead><tr><th>功能</th><th>说明</th><th>普通</th><th>高级</th><th>超级</th></tr></thead>
+            <thead><tr><th>功能</th><th>说明</th><th>普通</th><th>高级</th><th>超级</th><th class="highlight-col">企业托管</th></tr></thead>
             <tbody>
-                <tr><td>坐标点数统计</td><td>统计 DAT 文件点数</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>提取文件名</td><td>提取文件名列表</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>信息提取</td><td>多工作簿 → 台账提取</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>批量填充</td><td>台账 → 多工作簿填充</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>超级填充</td><td>多工作表多单元格映射填充</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td></tr>
-                <tr><td>超级提取</td><td>多工作表多单元格映射提取</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td></tr>
-                <tr><td>二次填充</td><td>记录 → 框架报告填充</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>报告记录填充</td><td>原始记录填充报告</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>批量重命名</td><td>按台账重命名文件</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>本地二维码</td><td>生成二维码图片，支付宝扫描后即可看到二维码所含信息</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>网页二维码</td><td>生成二维码图片，微信或者支付宝扫描后显示网页链接，点击链接后可看到二维码所含信息</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>普通插入图片</td><td>单个工作表 1 个单元格</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>批量图片插入</td><td>多工作表各 1 单元格</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>多工作表多单元格图片插入</td><td>最灵活的图片插入</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td></tr>
-                <tr><td>就地图片插入</td><td>当前表内批量插图片</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>图表转图片</td><td>图表 → 图片固化</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>PDF 合并 / 拆分</td><td>PDF 工具</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>打印</td><td>批量打印 / PDF 导出</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>文件查询</td><td>本地文件库查询</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>文件管理</td><td>管理本地文件库</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>文档目录</td><td>定义 Json 路径</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>工作表导航</td><td>选择工作表显隐</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>创建工作表</td><td>批量创建</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>提取/重命名工作表</td><td>表名管理</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>化零为整</td><td>多工作簿合并</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>合二为一</td><td>按前缀合并</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>删除/拆分工作表</td><td>工作表维护</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>清除公式</td><td>批量清除</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>批量删页</td><td>按数据量删页</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>批量删列</td><td>跨文件删列</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>批量替换</td><td>跨文件替换</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>登记台账</td><td>DWG 提取</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
+                <tr><td>智能删页</td><td class="desc">按台账数据量自动算页数，支持有表头/无表头/复杂签字尾行，无限工作表配置</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>当前表就地插入</td><td class="desc">当前表按列批量插图到指定单元格（支持适应/原始尺寸）</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>页眉页脚插入</td><td class="desc">宽度自适应高度（按原图比例算高，不变形），支持左中右对齐</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>批量删行删列</td><td class="desc">按范围（1,3-5 或 A,C-E）倒序删除，防索引偏移</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>批量替换</td><td class="desc">替换 #N/A / #REF! 等错误值，按区域批量查找替换</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>删除指定工作表</td><td class="desc">按序号批量删表（含隐藏/深度隐藏）</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>超链接回写台账</td><td class="desc">生成成功后自动在台账写超链接 + 状态标记</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>电子委托单超级映射</td><td class="desc">多工作表多单元格映射，台账 ↔ 外部 Excel 双向批量同步</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>DAT 坐标提取 / 统计</td><td class="desc">批量解析 DAT 坐标文件写入台账，支持坐标数量统计</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>超链接断链自愈</td><td class="desc">扫描文件夹 + 匹配台账文件名 + 批量修复/补齐超链接</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>多工作簿正向填充</td><td class="desc">按模板批量替换散落文件 + 另存为新文件（支持批量改写文件名）</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>多工作簿反向提取</td><td class="desc">批量从散落文件中按主键提取指定单元格回填台账</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>多区域多表静默打印</td><td class="desc">指定工作表/打印区域/份数，一次批量静默打印</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>Word 无头打印</td><td class="desc">Word 文档静默打印（已攻克非活动状态报错，需 Activate + Minimize）</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>批量公式转数值</td><td class="desc">按文件批量把公式转为静态数值（保留数字丢弃公式）</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>批量删除工作表</td><td class="desc">按序号批量删表（支持 1,3-5 范围，含隐藏/深度隐藏）</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>PDF 合并 / 拆分</td><td class="desc">合并多个 PDF；拆分支持每页一个 / 按页码范围 / 按页数均分 / 奇偶页提取</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>合并工作簿</td><td class="desc">多文件合并为一个（全部工作表 / 指定索引）；主副文件夹按编号自动配对合并</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>工作表合并 / 拆分</td><td class="desc">当前工作簿多表按表头合并（可加来源表名列）；按指定列拆分成多张 sheet</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>批量重命名文件</td><td class="desc">按台账两列映射（原名→新名），一次批量修改上百个文件名</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>规范库管理</td><td class="desc">拖拽批量建库 + 模糊搜索 + 双击直接打开常用规范文件</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>报告数据填充</td><td class="desc">跨文件夹自动匹配记录表，按规则批量填入报告（自动分页 + 填充）</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>本地二维码</td><td class="desc">台账行信息生成二维码，支付宝扫码直接查看核心信息</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>专业图表绘制（5 个）</td><td class="desc">击实曲线 / 细度模数 / 高填方颗粒分析 / 道面粗集料级配 / 水稳粗集料级配（自动拟合 + 公式计算）</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
             </tbody>
         </table>
     </div>
 
-    <div class="section-title">📊 图表天地</div>
+    <!-- ===== 4. 超级会员旗舰功能 ===== -->
+    <div class="section-title">👑 超级会员旗舰功能（行业壁垒 · 视觉旗舰）</div>
     <div class="table-wrap">
         <table>
-            <thead><tr><th>功能</th><th>普通</th><th>高级</th><th>超级</th></tr></thead>
+            <thead><tr><th>功能</th><th>说明</th><th>普通</th><th>高级</th><th>超级</th><th class="highlight-col">企业托管</th></tr></thead>
             <tbody>
-                <tr><td>击实图表</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>高填方颗粒分析图表</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>细度模数图表</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>道面粗集料图表</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>水稳粗集料图表</td><td class="cross">✘</td><td class="check">✔</td><td class="check">✔</td></tr>
+                <tr><td>CAD 图纸提取</td><td class="desc">ACadSharp 解析 DWG 文本 + 字段别名模糊匹配 + 台账写入（技术壁垒 · 行业差异化）</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>矿料掺配规划</td><td class="desc">Excel 规划求解 + 自动出图 + 实时拖动比例条，级配曲线秒出</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>网页二维码</td><td class="desc">信息托管到网页，二维码颗粒大易扫，支持任意设备查看、可分享</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>图表转图片固化</td><td class="desc">批量把 Excel 图表转为高清图片（数据固化，防篡改）</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>完整数据驾驶舱</td><td class="desc">ECharts 大屏 · 拖拽布局 · 智能折叠 · 搜索高亮</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>局域网手机扫码</td><td class="desc">局域网内手机扫码直接查看大屏（会议/工地演示利器）</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>全部 5 套界面皮肤</td><td class="desc">内置美化 + 沉稳商务 + 自然绿意 + 典雅紫调 + 活力暖红（经典还原所有档位可用）</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>优先技术支持</td><td class="desc">48 小时内响应</td><td class="cross">✘</td><td class="cross">✘</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
             </tbody>
         </table>
     </div>
 
-    <div class="section-title">🔗 启动程序</div>
+    <!-- ===== 5. 基础体验（全档可用）===== -->
+    <div class="section-title">🎨 基础体验（全档可用）</div>
     <div class="table-wrap">
         <table>
-            <thead><tr><th>功能</th><th>普通</th><th>高级</th><th>超级</th></tr></thead>
+            <thead><tr><th>功能</th><th>说明</th><th>普通</th><th>高级</th><th>超级</th><th class="highlight-col">企业托管</th></tr></thead>
             <tbody>
-                <tr><td>DeepSeek</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>微信</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
-                <tr><td>AutoCAD</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td></tr>
+                <tr><td>基础数据大屏</td><td class="desc">固定面板版（不含拖拽/折叠/搜索/扫码）</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>经典还原皮肤</td><td class="desc">默认皮肤（WinForms 经典灰，护眼清爽）</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>快捷方式启动器</td><td class="desc">任务窗格卡片式快捷启动，拖拽排序、自定义图标</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>一机一码授权</td><td class="desc">硬件绑定 · 年度授权 · 自动更新</td><td class="check">✔</td><td class="check">✔</td><td class="check">✔</td><td class="check highlight-col">✔</td></tr>
             </tbody>
         </table>
     </div>
 
-    <div class="trial-note">
-        <strong>🎁 试用期（30天）额外开放：</strong>
-        批量删页、超级填充 —— 体验后更想升级
-    </div>
-
-    <div class="section-title">📋 总结</div>
+    <!-- ===== 6. RPA 智能托管 ===== -->
+    <div class="section-title">🤖 RPA 智能托管（企业托管专属）</div>
     <div class="table-wrap">
         <table>
-            <thead><tr><th>会员等级</th><th>可用功能数</th><th>核心特点</th></tr></thead>
+            <thead><tr><th>功能</th><th>说明</th><th>普通</th><th>高级</th><th>超级</th><th class="highlight-col">企业托管</th></tr></thead>
             <tbody>
-                <tr><td>普通会员</td><td>~35 个</td><td>核心生成 + 基础工具箱</td></tr>
-                <tr><td>高级会员</td><td>~51 个</td><td>全套后处理 + 图表 + CAD</td></tr>
-                <tr><td>超级会员</td><td>~56 个（全）</td><td>全领域全专业覆盖+无限扩展 + 旗舰功能</td></tr>
+                <tr><td>RPA 无人值守托管</td><td class="desc">定时 / 手动 / 一键唤醒，全链路自动化（提取 → 生成 → 后处理 → 打印 → 回写）</td><td class="cross">✘</td><td class="cross">✘</td><td class="cross">✘</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>多任务串行调度</td><td class="desc">防并发抢锁，多任务自动排队执行</td><td class="cross">✘</td><td class="cross">✘</td><td class="cross">✘</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>失败隔离</td><td class="desc">每节点 try-catch 兜底，单点失败不阻断后续流水线</td><td class="cross">✘</td><td class="cross">✘</td><td class="cross">✘</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>台账自动备份</td><td class="desc">执行前备份台账（失败不阻断，仅告警）</td><td class="cross">✘</td><td class="cross">✘</td><td class="cross">✘</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>执行报告落盘</td><td class="desc">节点耗时 + 失败明细 + 生成文件清单（带时间戳）</td><td class="cross">✘</td><td class="cross">✘</td><td class="cross">✘</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>前置校验防线</td><td class="desc">开跑前一次性查完所有条件，避免"跑到一半才炸"</td><td class="cross">✘</td><td class="cross">✘</td><td class="cross">✘</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>后台静默执行</td><td class="desc">独立 Excel 实例，不干扰用户前台工作</td><td class="cross">✘</td><td class="cross">✘</td><td class="cross">✘</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>24 小时专属支持</td><td class="desc">企业专属响应通道</td><td class="cross">✘</td><td class="cross">✘</td><td class="cross">✘</td><td class="check highlight-col">✔</td></tr>
+                <tr><td>部署实施</td><td class="desc">远程 / 现场部署实施（另计）</td><td class="cross">✘</td><td class="cross">✘</td><td class="cross">✘</td><td class="check highlight-col">另计</td></tr>
             </tbody>
         </table>
     </div>
 
-    <!-- ===== 联系方式（含收款码） ===== -->
+    <!-- ===== 7. 总结 ===== -->
+    <div class="section-title">📋 一图看懂 · 会员等级对比</div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>会员等级</th><th>定位</th><th>核心特点</th></tr></thead>
+            <tbody>
+                <tr><td style="font-weight: bold;">普通会员</td><td>个人施工员 / 资料员入门</td><td>批量生成 Excel + Word · 无限扩展 · 基础工具箱 · 经典皮肤 · 基础大屏</td></tr>
+                <tr><td style="font-weight: bold; color: var(--orange);">高级会员</td><td>资料员团队主力</td><td>全套后处理 · 数据增强 · 专业图表 · 规范库 · 报告填充 · 本地二维码</td></tr>
+                <tr><td style="font-weight: bold; color: var(--gold);">超级会员</td><td>追求视觉 + 行业壁垒</td><td>CAD 提取 · 矿料掺配 · 网页二维码 · 图表固化 · 完整大屏 · 手机扫码 · 5 套皮肤</td></tr>
+                <tr><td style="font-weight: bold; color: #b8860b;">企业托管版</td><td>B 端替代人力</td><td>超级全部 + RPA 无人值守 + 多任务调度 + 失败隔离 + 执行报告 + 24 小时支持</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ===== 选型引导 ===== -->
+    <div class="note">
+        <strong>💡 不知道选哪个？</strong><br>
+        · 只要批量生成，后处理自己动手 → <strong>普通会员（¥99/年）</strong><br>
+        · 想一键把资料加工完（删页 / 插图 / 打印 / 合并 / 转换）→ <strong>高级会员（¥299/年）</strong><br>
+        · 要 CAD 提取 + 矿料掺配 + 视觉大屏 + 5 套皮肤 → <strong>超级会员（¥699/年）</strong><br>
+        · 要定时无人值守，替代一个资料员 → <strong>企业托管版（¥1999/年起）</strong>
+    </div>
+
+    <!-- ===== 联系方式 ===== -->
     <div class="contact-card">
         <h2>📞 如何购买？</h2>
         <p>请联系开发者获取注册码：</p>
         <p>QQ：<a href="tencent://message/?uin=969814912">969814912</a></p>
         <p>微信：<strong>969814912</strong></p>
-        <p style="color:#888; font-size:0.9em;">付款后提供机器码，当天即可收到注册码。</p>
+        <p style="color:#888; font-size:0.9em; margin-top: 10px;">付款后提供机器码，当天即可收到注册码。支持升级补差价。</p>
     </div>
 
     <div class="footer">
